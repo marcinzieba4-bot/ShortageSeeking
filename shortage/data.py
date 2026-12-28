@@ -67,10 +67,15 @@ def prices(tickers, refresh=False):
 def item_series(refresh=False):
     """Monthly price for every item, PeriodIndex(M). Returns (DataFrame, meta)."""
     wb = worldbank(refresh)
+    f = os.path.join(RAW, "publisher_series.csv")
+    pub = pd.read_csv(f, index_col=0) if os.path.exists(f) else None
+    if pub is not None: pub.index = pd.PeriodIndex(pub.index, freq="M")
     out = {}
     for key, label, src, sid, theme in C.ITEMS:
         if src == "wb":
             s = wb[sid]
+        elif src in ("imf", "bls") and pub is not None and key in pub:
+            s = pub[key].dropna()                     # same series from the publisher (feeds.py); the mirror stopped in 2025
         elif src == "imf":
             s = dbnomics("IMF", "PCPS/" + sid, refresh)
         elif src == "bls":

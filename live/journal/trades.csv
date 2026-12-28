@@ -1,0 +1,2 @@
+id,theme,assets,source_signal,signal,entry,why_bought,status,exit_signal,exit,why_sold,days,ret,spy,contrib,source,first_recorded,closed_recorded,note
+copper|2026-10-12,Copper miners,COPX,price,2026-10-12,2026-10-13,"Copper price +16% in 6 months (0.7 standard deviations above its norm); 6-month return +1%, ranked 3 of 3 active",closed,2026-12-07,2026-12-08,shortage signal ended,39,-24.92,-6.90,-8.842,backfill,2026-12-28,2026-12-28,

@@ -1,0 +1,7 @@
+pandas
+numpy
+yfinance
+openpyxl
+markdown
+boto3
+pyarrow

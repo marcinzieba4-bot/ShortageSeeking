@@ -141,6 +141,7 @@ month,series,n
 2026-08,_all,216672
 2026-09,_all,371724
 2026-10,_all,373181
+2026-11,_all,298230
 2015-01,agri_glut,3
 2015-02,agri_glut,4
 2015-03,agri_glut,0
@@ -283,6 +284,7 @@ month,series,n
 2026-08,agri_glut,3
 2026-09,agri_glut,10
 2026-10,agri_glut,7
+2026-11,agri_glut,8
 2015-01,agri_short,0
 2015-02,agri_short,0
 2015-03,agri_short,0
@@ -425,6 +427,7 @@ month,series,n
 2026-08,agri_short,1
 2026-09,agri_short,0
 2026-10,agri_short,0
+2026-11,agri_short,1
 2015-01,aluminum_glut,0
 2015-02,aluminum_glut,0
 2015-03,aluminum_glut,0
@@ -567,6 +570,7 @@ month,series,n
 2026-08,aluminum_glut,0
 2026-09,aluminum_glut,1
 2026-10,aluminum_glut,0
+2026-11,aluminum_glut,0
 2015-01,aluminum_short,0
 2015-02,aluminum_short,0
 2015-03,aluminum_short,0
@@ -709,6 +713,7 @@ month,series,n
 2026-08,aluminum_short,2
 2026-09,aluminum_short,0
 2026-10,aluminum_short,2
+2026-11,aluminum_short,0
 2015-01,chips_glut,0
 2015-02,chips_glut,0
 2015-03,chips_glut,0
@@ -851,6 +856,7 @@ month,series,n
 2026-08,chips_glut,2
 2026-09,chips_glut,4
 2026-10,chips_glut,0
+2026-11,chips_glut,7
 2015-01,chips_short,0
 2015-02,chips_short,0
 2015-03,chips_short,0
@@ -993,6 +999,7 @@ month,series,n
 2026-08,chips_short,32
 2026-09,chips_short,17
 2026-10,chips_short,23
+2026-11,chips_short,29
 2015-01,coal_glut,0
 2015-02,coal_glut,0
 2015-03,coal_glut,4
@@ -1135,6 +1142,7 @@ month,series,n
 2026-08,coal_glut,3
 2026-09,coal_glut,0
 2026-10,coal_glut,0
+2026-11,coal_glut,0
 2015-01,coal_short,0
 2015-02,coal_short,0
 2015-03,coal_short,1
@@ -1277,6 +1285,7 @@ month,series,n
 2026-08,coal_short,3
 2026-09,coal_short,3
 2026-10,coal_short,3
+2026-11,coal_short,1
 2015-01,cocoa_f_glut,0
 2015-02,cocoa_f_glut,0
 2015-03,cocoa_f_glut,0
@@ -1419,6 +1428,7 @@ month,series,n
 2026-08,cocoa_f_glut,0
 2026-09,cocoa_f_glut,1
 2026-10,cocoa_f_glut,0
+2026-11,cocoa_f_glut,0
 2015-01,cocoa_f_short,1
 2015-02,cocoa_f_short,0
 2015-03,cocoa_f_short,0
@@ -1561,6 +1571,7 @@ month,series,n
 2026-08,cocoa_f_short,0
 2026-09,cocoa_f_short,0
 2026-10,cocoa_f_short,1
+2026-11,cocoa_f_short,0
 2015-01,containers_glut,0
 2015-02,containers_glut,0
 2015-03,containers_glut,2
@@ -1703,6 +1714,7 @@ month,series,n
 2026-08,containers_glut,0
 2026-09,containers_glut,0
 2026-10,containers_glut,0
+2026-11,containers_glut,0
 2015-01,containers_short,0
 2015-02,containers_short,0
 2015-03,containers_short,0
@@ -1845,6 +1857,7 @@ month,series,n
 2026-08,containers_short,0
 2026-09,containers_short,2
 2026-10,containers_short,0
+2026-11,containers_short,0
 2015-01,copper_glut,0
 2015-02,copper_glut,0
 2015-03,copper_glut,0
@@ -1987,6 +2000,7 @@ month,series,n
 2026-08,copper_glut,0
 2026-09,copper_glut,0
 2026-10,copper_glut,0
+2026-11,copper_glut,0
 2015-01,copper_short,1
 2015-02,copper_short,1
 2015-03,copper_short,0
@@ -2129,6 +2143,7 @@ month,series,n
 2026-08,copper_short,2
 2026-09,copper_short,4
 2026-10,copper_short,0
+2026-11,copper_short,2
 2015-01,eggs_glut,1
 2015-02,eggs_glut,2
 2015-03,eggs_glut,1
@@ -2271,6 +2286,7 @@ month,series,n
 2026-08,eggs_glut,0
 2026-09,eggs_glut,0
 2026-10,eggs_glut,1
+2026-11,eggs_glut,1
 2015-01,eggs_short,1
 2015-02,eggs_short,0
 2015-03,eggs_short,1
@@ -2413,6 +2429,7 @@ month,series,n
 2026-08,eggs_short,2
 2026-09,eggs_short,1
 2026-10,eggs_short,1
+2026-11,eggs_short,1
 2015-01,eu_gas_glut,0
 2015-02,eu_gas_glut,0
 2015-03,eu_gas_glut,0
@@ -2555,6 +2572,7 @@ month,series,n
 2026-08,eu_gas_glut,1
 2026-09,eu_gas_glut,0
 2026-10,eu_gas_glut,0
+2026-11,eu_gas_glut,0
 2015-01,eu_gas_short,0
 2015-02,eu_gas_short,0
 2015-03,eu_gas_short,0
@@ -2697,6 +2715,7 @@ month,series,n
 2026-08,eu_gas_short,1
 2026-09,eu_gas_short,1
 2026-10,eu_gas_short,1
+2026-11,eu_gas_short,0
 2015-01,fertilizer_glut,0
 2015-02,fertilizer_glut,0
 2015-03,fertilizer_glut,0
@@ -2839,6 +2858,7 @@ month,series,n
 2026-08,fertilizer_glut,0
 2026-09,fertilizer_glut,0
 2026-10,fertilizer_glut,0
+2026-11,fertilizer_glut,0
 2015-01,fertilizer_short,0
 2015-02,fertilizer_short,0
 2015-03,fertilizer_short,0
@@ -2981,6 +3001,7 @@ month,series,n
 2026-08,fertilizer_short,4
 2026-09,fertilizer_short,2
 2026-10,fertilizer_short,1
+2026-11,fertilizer_short,2
 2015-01,gpu_glut,0
 2015-02,gpu_glut,1
 2015-03,gpu_glut,0
@@ -3123,6 +3144,7 @@ month,series,n
 2026-08,gpu_glut,3
 2026-09,gpu_glut,1
 2026-10,gpu_glut,0
+2026-11,gpu_glut,8
 2015-01,gpu_short,0
 2015-02,gpu_short,0
 2015-03,gpu_short,0
@@ -3265,6 +3287,7 @@ month,series,n
 2026-08,gpu_short,10
 2026-09,gpu_short,7
 2026-10,gpu_short,15
+2026-11,gpu_short,31
 2015-01,lithium_glut,0
 2015-02,lithium_glut,0
 2015-03,lithium_glut,0
@@ -3407,6 +3430,7 @@ month,series,n
 2026-08,lithium_glut,0
 2026-09,lithium_glut,0
 2026-10,lithium_glut,0
+2026-11,lithium_glut,0
 2015-01,lithium_short,0
 2015-02,lithium_short,0
 2015-03,lithium_short,0
@@ -3549,6 +3573,7 @@ month,series,n
 2026-08,lithium_short,0
 2026-09,lithium_short,0
 2026-10,lithium_short,1
+2026-11,lithium_short,0
 2015-01,lumber_glut,0
 2015-02,lumber_glut,0
 2015-03,lumber_glut,0
@@ -3691,6 +3716,7 @@ month,series,n
 2026-08,lumber_glut,0
 2026-09,lumber_glut,0
 2026-10,lumber_glut,0
+2026-11,lumber_glut,0
 2015-01,lumber_short,0
 2015-02,lumber_short,0
 2015-03,lumber_short,0
@@ -3833,6 +3859,7 @@ month,series,n
 2026-08,lumber_short,1
 2026-09,lumber_short,0
 2026-10,lumber_short,1
+2026-11,lumber_short,0
 2015-01,memory_glut,0
 2015-02,memory_glut,0
 2015-03,memory_glut,0
@@ -3975,6 +4002,7 @@ month,series,n
 2026-08,memory_glut,2
 2026-09,memory_glut,0
 2026-10,memory_glut,0
+2026-11,memory_glut,0
 2015-01,memory_short,0
 2015-02,memory_short,0
 2015-03,memory_short,0
@@ -4117,6 +4145,7 @@ month,series,n
 2026-08,memory_short,7
 2026-09,memory_short,4
 2026-10,memory_short,8
+2026-11,memory_short,9
 2015-01,nickel_glut,0
 2015-02,nickel_glut,0
 2015-03,nickel_glut,0
@@ -4259,6 +4288,7 @@ month,series,n
 2026-08,nickel_glut,0
 2026-09,nickel_glut,0
 2026-10,nickel_glut,1
+2026-11,nickel_glut,0
 2015-01,nickel_short,0
 2015-02,nickel_short,1
 2015-03,nickel_short,0
@@ -4401,6 +4431,7 @@ month,series,n
 2026-08,nickel_short,0
 2026-09,nickel_short,0
 2026-10,nickel_short,0
+2026-11,nickel_short,1
 2015-01,oil_glut,1
 2015-02,oil_glut,0
 2015-03,oil_glut,1
@@ -4543,6 +4574,7 @@ month,series,n
 2026-08,oil_glut,2
 2026-09,oil_glut,1
 2026-10,oil_glut,5
+2026-11,oil_glut,1
 2015-01,oil_short,1
 2015-02,oil_short,5
 2015-03,oil_short,1
@@ -4685,6 +4717,7 @@ month,series,n
 2026-08,oil_short,12
 2026-09,oil_short,23
 2026-10,oil_short,9
+2026-11,oil_short,6
 2015-01,power_eq_glut,0
 2015-02,power_eq_glut,0
 2015-03,power_eq_glut,0
@@ -4827,6 +4860,7 @@ month,series,n
 2026-08,power_eq_glut,1
 2026-09,power_eq_glut,0
 2026-10,power_eq_glut,0
+2026-11,power_eq_glut,0
 2015-01,power_eq_short,0
 2015-02,power_eq_short,0
 2015-03,power_eq_short,0
@@ -4969,6 +5003,7 @@ month,series,n
 2026-08,power_eq_short,2
 2026-09,power_eq_short,2
 2026-10,power_eq_short,2
+2026-11,power_eq_short,2
 2015-01,uranium_glut,0
 2015-02,uranium_glut,0
 2015-03,uranium_glut,0
@@ -5111,6 +5146,7 @@ month,series,n
 2026-08,uranium_glut,0
 2026-09,uranium_glut,0
 2026-10,uranium_glut,0
+2026-11,uranium_glut,0
 2015-01,uranium_short,0
 2015-02,uranium_short,0
 2015-03,uranium_short,0
@@ -5253,6 +5289,7 @@ month,series,n
 2026-08,uranium_short,0
 2026-09,uranium_short,1
 2026-10,uranium_short,1
+2026-11,uranium_short,2
 2015-01,us_gas_glut,2
 2015-02,us_gas_glut,0
 2015-03,us_gas_glut,2
@@ -5395,6 +5432,7 @@ month,series,n
 2026-08,us_gas_glut,0
 2026-09,us_gas_glut,0
 2026-10,us_gas_glut,0
+2026-11,us_gas_glut,0
 2015-01,us_gas_short,0
 2015-02,us_gas_short,1
 2015-03,us_gas_short,0
@@ -5537,6 +5575,7 @@ month,series,n
 2026-08,us_gas_short,2
 2026-09,us_gas_short,2
 2026-10,us_gas_short,3
+2026-11,us_gas_short,2
 2015-01,used_cars_glut,1
 2015-02,used_cars_glut,0
 2015-03,used_cars_glut,0
@@ -5679,6 +5718,7 @@ month,series,n
 2026-08,used_cars_glut,0
 2026-09,used_cars_glut,1
 2026-10,used_cars_glut,1
+2026-11,used_cars_glut,0
 2015-01,used_cars_short,0
 2015-02,used_cars_short,0
 2015-03,used_cars_short,0
@@ -5821,3 +5861,4 @@ month,series,n
 2026-08,used_cars_short,1
 2026-09,used_cars_short,1
 2026-10,used_cars_short,0
+2026-11,used_cars_short,2

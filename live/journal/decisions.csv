@@ -1,0 +1,4 @@
+date,trade,kind,bought,sold,holds,active,source,first_recorded
+2026-11-10,2026-11-11,scheduled re-pick,,,Copper miners,Copper miners,backfill,2026-12-28
+2026-12-07,2026-12-08,signal ended,,Copper miners,,,backfill,2026-12-28
+2026-12-10,2026-12-11,scheduled re-pick,,,,,backfill,2026-12-28

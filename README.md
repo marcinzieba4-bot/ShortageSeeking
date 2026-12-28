@@ -4,6 +4,10 @@ A rule-based strategy that looks for the most statistically unusual **physical s
 the listed producers of whatever is scarce. Back-tested from January 2018 to November 2026 using only
 information that was published before each trade.
 
+**Live:** the version tracked on [zembihf.xyz](https://zembihf.xyz/discretionary-ai/#shortageseeker/now) is the monthly top-3
+rotation (version 6 below). [STRATEGY.md](STRATEGY.md) is its strategy document and *Live operation* below explains the
+daily refresh. The rest of this file is the research log, oldest version first.
+
 **Headline:** 71 shortage signals since 2018. The portfolio returned 19.0% a year (Sharpe 0.99) while being
 invested only 56% of the time, against 14.2% (Sharpe 0.79) for SPY. The edge is real but lumpy: ten trades
 produced about three quarters of the total gain, and only 56% of signals made money.
@@ -131,6 +135,30 @@ These splits were found after the fact, so they are ideas to test going forward,
 - Everything else is off. Precious metals, aluminium and urea are in sharp declines.
 
 Full table: `outputs/live_signals.csv`.
+
+## Live operation
+
+`python live_refresh.py` does the whole day: download, signals, backtest, journal, pages, deploy, check. It ends with
+`SHORTAGESEEKER OK - ...` or `SHORTAGESEEKER FAILED: ...` and prints a `TRADE` line per order. `--no-deploy` skips the upload.
+It needs `pip install -r requirements-live.txt` and the site's AWS keys in `AWS_Key` / `AWS_Pass`.
+
+| File | What it does |
+|---|---|
+| `shortage/feeds.py` | Refreshes every input. The db.nomics copies of the IMF and BLS series stopped in 2025, so they are now read from the publishers |
+| `shortage/live.py` | Signals, positions, orders, backtest to date, robustness table, and the append-only journal in `live/journal/` |
+| `shortage/site.py` | The four pages, the registry entry and hub, and the card on the home page. Shared files are re-read right before each write and other strategies' parts are never touched |
+| `tests/replay.py` | Replays past days one by one, seeing only what had been published: on time, two days late, and after missed runs |
+
+Three differences from the research code, all about being able to trade it:
+
+- **Fills are at the next session's close,** not at the close that produced the signal (the refresh runs after that close).
+  Full history: 38.7% a year instead of 37.8%, Sharpe 1.23 instead of 1.21. Single years move a lot (2026 to 24 December: +53% instead of +38%).
+- **A monthly figure counts from the first session whose refresh had it** (`live/releases.csv`). A late release keeps the last known
+  signal for up to 10 sessions and never back-dates a trade.
+- **The revived feeds change recent history slightly.** With them, the research version's 2026 is +37.8% to 24 December instead of +41.0%.
+
+The earnings-call dataset still ends in May 2026. All six call signals that were on ended on 2 July 2026 for lack of data, and the 22 themes
+tracked only through calls cannot fire until a new edition appears. The refresh checks for one every day.
 
 ## Version 2: news, gluts, the futures curve, and trade management
 

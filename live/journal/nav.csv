@@ -1,0 +1,32 @@
+date,strategy,spy,all_themes,holds,status,source,recorded
+2026-11-11,0.2589,1.3188,2.1047,Copper miners,final,backfill,2026-12-28
+2026-11-12,-1.0942,-0.3540,-1.2195,Copper miners,final,backfill,2026-12-28
+2026-11-13,-0.8137,-0.3632,-0.7276,Copper miners,final,backfill,2026-12-28
+2026-11-16,-1.7766,-1.9115,-3.0787,Copper miners,final,backfill,2026-12-28
+2026-11-17,-0.1018,-1.0149,-1.1201,Copper miners,final,backfill,2026-12-28
+2026-11-18,-2.0955,-0.3058,-1.0458,Copper miners,final,backfill,2026-12-28
+2026-11-19,-1.0332,-1.9625,-1.7145,Copper miners,final,backfill,2026-12-28
+2026-11-20,-1.6442,-3.6403,-4.4967,Copper miners,final,backfill,2026-12-28
+2026-11-23,2.2678,4.7085,5.1267,Copper miners,final,backfill,2026-12-28
+2026-11-24,-1.4169,-0.4859,-1.8014,Copper miners,final,backfill,2026-12-28
+2026-11-25,0.6470,-0.2894,0.5623,Copper miners,final,backfill,2026-12-28
+2026-11-27,1.5447,1.6213,3.2974,Copper miners,final,backfill,2026-12-28
+2026-11-30,0.5923,0.6316,1.1261,Copper miners,final,backfill,2026-12-28
+2026-12-01,0.4769,0.8364,1.9747,Copper miners,final,backfill,2026-12-28
+2026-12-02,0.2106,-0.0257,0.3033,Copper miners,final,backfill,2026-12-28
+2026-12-03,0.3757,0.0433,1.0996,Copper miners,final,backfill,2026-12-28
+2026-12-04,-0.4233,-1.5017,-1.7441,Copper miners,final,backfill,2026-12-28
+2026-12-07,-0.2656,-0.9532,-1.7595,Copper miners,final,backfill,2026-12-28
+2026-12-08,0.1977,0.4465,-0.4788,Copper miners,final,backfill,2026-12-28
+2026-12-09,-0.0224,0.0538,1.7120,cash,final,backfill,2026-12-28
+2026-12-10,0.0109,-2.9320,-3.6497,cash,final,backfill,2026-12-28
+2026-12-11,0.0328,0.2544,-0.2074,cash,final,backfill,2026-12-28
+2026-12-14,0.0109,-1.1144,-1.1081,cash,final,backfill,2026-12-28
+2026-12-15,0.0109,-1.2704,-1.0505,cash,final,backfill,2026-12-28
+2026-12-16,0.0109,1.1008,1.6490,cash,final,backfill,2026-12-28
+2026-12-17,0.0000,3.3024,3.2616,cash,final,backfill,2026-12-28
+2026-12-18,0.0328,1.4770,0.6834,cash,final,backfill,2026-12-28
+2026-12-21,0.0109,0.5623,0.4408,cash,final,backfill,2026-12-28
+2026-12-22,0.0208,-0.3800,-0.8397,cash,final,backfill,2026-12-28
+2026-12-23,0.0000,0.7877,1.1759,cash,provisional,backfill,2026-12-28
+2026-12-24,0.0438,0.7884,0.2206,cash,provisional,backfill,2026-12-28

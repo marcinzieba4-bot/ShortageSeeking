@@ -1,0 +1,573 @@
+{
+ "recorded": "2026-12-28 10:58 UTC",
+ "asof": {
+  "market": "2026-12-24",
+  "generated": "2026-12-28 10:58 UTC",
+  "first_live": "2026-12-28",
+  "frozen": "2026-11-10",
+  "inception": "2018-01-02",
+  "next_session": "2026-12-28",
+  "last_repick": "2026-12-10",
+  "next_repick": "2027-01-12",
+  "next_repick_trade": "2027-01-13",
+  "sessions_to_repick": 11
+ },
+ "positions": [],
+ "orders": [],
+ "active": [],
+ "watch": {
+  "price": [
+   {
+    "item": "Semiconductor PPI",
+    "theme": "Semiconductors",
+    "month": "2026-11",
+    "on": false,
+    "z": -0.04,
+    "chg6": -1.2,
+    "below_high": -2.4,
+    "need": 2.5,
+    "feed": "chips"
+   },
+   {
+    "item": "Soybeans",
+    "theme": "Agribusiness",
+    "month": "2026-11",
+    "on": false,
+    "z": 0.49,
+    "chg6": 7.4,
+    "below_high": -3.1,
+    "need": 12.2,
+    "feed": "soybeans"
+   },
+   {
+    "item": "Sugar, world",
+    "theme": "Sugar (futures)",
+    "month": "2026-11",
+    "on": false,
+    "z": 0.95,
+    "chg6": 14.7,
+    "below_high": -11.4,
+    "need": 12.8,
+    "feed": "sugar"
+   },
+   {
+    "item": "Used cars CPI",
+    "theme": "Auto dealers / rental",
+    "month": "2026-11",
+    "on": false,
+    "z": -0.43,
+    "chg6": -1.9,
+    "below_high": -6.2,
+    "need": 16.5,
+    "feed": "used_cars"
+   },
+   {
+    "item": "Maize",
+    "theme": "Agribusiness",
+    "month": "2026-11",
+    "on": false,
+    "z": -0.22,
+    "chg6": -2.0,
+    "below_high": -11.6,
+    "need": 20.7,
+    "feed": "maize"
+   },
+   {
+    "item": "Cotton, A Index",
+    "theme": "Cotton (futures)",
+    "month": "2026-11",
+    "on": false,
+    "z": -0.18,
+    "chg6": -2.0,
+    "below_high": -5.7,
+    "need": 21.2,
+    "feed": "cotton"
+   },
+   {
+    "item": "Zinc",
+    "theme": "Zinc miners",
+    "month": "2026-11",
+    "on": false,
+    "z": 0.27,
+    "chg6": 7.3,
+    "below_high": -7.1,
+    "need": 23.4,
+    "feed": "zinc"
+   },
+   {
+    "item": "Uranium",
+    "theme": "Uranium miners",
+    "month": "2026-11",
+    "on": false,
+    "z": 0.04,
+    "chg6": 6.0,
+    "below_high": 0.0,
+    "need": 27.8,
+    "feed": "uranium"
+   },
+   {
+    "item": "Coffee, Arabica",
+    "theme": "Coffee (futures)",
+    "month": "2026-11",
+    "on": false,
+    "z": -0.12,
+    "chg6": 1.4,
+    "below_high": -22.1,
+    "need": 28.4,
+    "feed": "coffee"
+   },
+   {
+    "item": "Wheat, US HRW",
+    "theme": "Agribusiness",
+    "month": "2026-11",
+    "on": false,
+    "z": -0.75,
+    "chg6": -7.3,
+    "below_high": -19.0,
+    "need": 31.2,
+    "feed": "wheat"
+   },
+   {
+    "item": "Copper",
+    "theme": "Copper miners",
+    "month": "2026-11",
+    "on": false,
+    "z": -0.65,
+    "chg6": -3.2,
+    "below_high": -9.6,
+    "need": 33.2,
+    "feed": "copper"
+   },
+   {
+    "item": "Crude oil, Brent",
+    "theme": "Oil & gas E&P",
+    "month": "2026-11",
+    "on": false,
+    "z": -0.64,
+    "chg6": -11.3,
+    "below_high": -23.8,
+    "need": 34.8,
+    "feed": "brent"
+   },
+   {
+    "item": "Natural gas, Europe",
+    "theme": "LNG / Europe gas",
+    "month": "2026-11",
+    "on": false,
+    "z": 0.86,
+    "chg6": 75.4,
+    "below_high": -0.5,
+    "need": 36.1,
+    "feed": "eu_gas"
+   },
+   {
+    "item": "Gold",
+    "theme": "Gold miners",
+    "month": "2026-11",
+    "on": false,
+    "z": -2.23,
+    "chg6": -16.7,
+    "below_high": -23.9,
+    "need": 38.5,
+    "feed": "gold"
+   },
+   {
+    "item": "DAP phosphate",
+    "theme": "Fertiliser producers",
+    "month": "2026-11",
+    "on": false,
+    "z": -0.17,
+    "chg6": 1.3,
+    "below_high": -2.9,
+    "need": 39.9,
+    "feed": "dap"
+   },
+   {
+    "item": "Aluminium",
+    "theme": "Aluminium smelters",
+    "month": "2026-11",
+    "on": false,
+    "z": -1.51,
+    "chg6": -15.6,
+    "below_high": -15.6,
+    "need": 41.3,
+    "feed": "aluminum"
+   },
+   {
+    "item": "Nickel",
+    "theme": "Nickel miners",
+    "month": "2026-11",
+    "on": false,
+    "z": -1.1,
+    "chg6": -16.8,
+    "below_high": -16.8,
+    "need": 53.7,
+    "feed": "nickel"
+   },
+   {
+    "item": "Iron ore",
+    "theme": "Iron ore majors",
+    "month": "2026-11",
+    "on": false,
+    "z": -0.89,
+    "chg6": -16.6,
+    "below_high": -16.6,
+    "need": 61.6,
+    "feed": "iron_ore"
+   },
+   {
+    "item": "Softwood lumber PPI",
+    "theme": "Timber & sawmills",
+    "month": "2026-11",
+    "on": false,
+    "z": -0.44,
+    "chg6": -9.4,
+    "below_high": -14.8,
+    "need": 62.3,
+    "feed": "lumber"
+   },
+   {
+    "item": "Coal, Australian",
+    "theme": "Thermal coal miners",
+    "month": "2026-11",
+    "on": false,
+    "z": 0.08,
+    "chg6": 6.9,
+    "below_high": -3.9,
+    "need": 63.7,
+    "feed": "coal"
+   },
+   {
+    "item": "Platinum",
+    "theme": "PGM miners",
+    "month": "2026-11",
+    "on": false,
+    "z": -2.16,
+    "chg6": -28.9,
+    "below_high": -41.6,
+    "need": 71.3,
+    "feed": "platinum"
+   },
+   {
+    "item": "Tin",
+    "theme": "Tin miners",
+    "month": "2026-11",
+    "on": false,
+    "z": -1.13,
+    "chg6": -17.6,
+    "below_high": -20.3,
+    "need": 75.3,
+    "feed": "tin"
+   },
+   {
+    "item": "Potash",
+    "theme": "Fertiliser producers",
+    "month": "2026-11",
+    "on": false,
+    "z": -0.53,
+    "chg6": -12.5,
+    "below_high": -12.5,
+    "need": 80.5,
+    "feed": "potash"
+   },
+   {
+    "item": "Palladium",
+    "theme": "PGM miners",
+    "month": "2026-11",
+    "on": false,
+    "z": -2.11,
+    "chg6": -34.0,
+    "below_high": -49.1,
+    "need": 96.5,
+    "feed": "palladium"
+   },
+   {
+    "item": "Cocoa",
+    "theme": "Cocoa (futures)",
+    "month": "2026-11",
+    "on": false,
+    "z": 0.82,
+    "chg6": 28.4,
+    "below_high": -50.3,
+    "need": 101.3,
+    "feed": "cocoa"
+   },
+   {
+    "item": "Silver",
+    "theme": "Silver miners",
+    "month": "2026-11",
+    "on": false,
+    "z": -2.7,
+    "chg6": -39.2,
+    "below_high": -48.5,
+    "need": 105.7,
+    "feed": "silver"
+   },
+   {
+    "item": "Urea",
+    "theme": "Fertiliser producers",
+    "month": "2026-11",
+    "on": false,
+    "z": -2.17,
+    "chg6": -46.2,
+    "below_high": -51.6,
+    "need": 106.8,
+    "feed": "urea"
+   },
+   {
+    "item": "Lithium",
+    "theme": "Lithium producers",
+    "month": "2026-11",
+    "on": false,
+    "z": -1.1,
+    "chg6": -32.7,
+    "below_high": -32.7,
+    "need": 155.6,
+    "feed": "lithium"
+   },
+   {
+    "item": "Natural gas, US",
+    "theme": "US gas producers",
+    "month": "2026-11",
+    "on": false,
+    "z": -0.0,
+    "chg6": 0.3,
+    "below_high": -61.2,
+    "need": 157.8,
+    "feed": "us_gas"
+   },
+   {
+    "item": "Eggs, retail price",
+    "theme": "Egg producers",
+    "month": "2026-11",
+    "on": false,
+    "z": 0.11,
+    "chg6": 5.0,
+    "below_high": -63.0,
+    "need": 170.6,
+    "feed": "eggs"
+   }
+  ],
+  "news": [
+   {
+    "theme": "Cocoa (futures)",
+    "month": "2026-11",
+    "on": false,
+    "heat": 1.23,
+    "mentions": 1,
+    "glut": 1.23
+   },
+   {
+    "theme": "AI accelerators",
+    "month": "2026-11",
+    "on": false,
+    "heat": 1.02,
+    "mentions": 53,
+    "glut": 0.87
+   },
+   {
+    "theme": "Nickel miners",
+    "month": "2026-11",
+    "on": false,
+    "heat": 1.0,
+    "mentions": 1,
+    "glut": 1.14
+   },
+   {
+    "theme": "Timber & sawmills",
+    "month": "2026-11",
+    "on": false,
+    "heat": 0.94,
+    "mentions": 1,
+    "glut": 0.92
+   },
+   {
+    "theme": "Aluminium smelters",
+    "month": "2026-11",
+    "on": false,
+    "heat": 0.91,
+    "mentions": 2,
+    "glut": 1.07
+   },
+   {
+    "theme": "Copper miners",
+    "month": "2026-11",
+    "on": false,
+    "heat": 0.91,
+    "mentions": 6,
+    "glut": 0.75
+   },
+   {
+    "theme": "Uranium miners",
+    "month": "2026-11",
+    "on": false,
+    "heat": 0.91,
+    "mentions": 4,
+    "glut": 0.92
+   },
+   {
+    "theme": "US gas producers",
+    "month": "2026-11",
+    "on": false,
+    "heat": 0.9,
+    "mentions": 7,
+    "glut": 0.8
+   },
+   {
+    "theme": "Grid & power equipment",
+    "month": "2026-11",
+    "on": false,
+    "heat": 0.84,
+    "mentions": 6,
+    "glut": 0.71
+   },
+   {
+    "theme": "Semiconductors",
+    "month": "2026-11",
+    "on": false,
+    "heat": 0.81,
+    "mentions": 69,
+    "glut": 1.26
+   },
+   {
+    "theme": "Memory chips (DRAM/HBM)",
+    "month": "2026-11",
+    "on": false,
+    "heat": 0.76,
+    "mentions": 21,
+    "glut": 0.4
+   },
+   {
+    "theme": "Container shipping",
+    "month": "2026-11",
+    "on": false,
+    "heat": 0.72,
+    "mentions": 2,
+    "glut": 0.71
+   },
+   {
+    "theme": "LNG / Europe gas",
+    "month": "2026-11",
+    "on": false,
+    "heat": 0.69,
+    "mentions": 2,
+    "glut": 0.8
+   },
+   {
+    "theme": "Oil & gas E&P",
+    "month": "2026-11",
+    "on": false,
+    "heat": 0.65,
+    "mentions": 38,
+    "glut": 0.54
+   },
+   {
+    "theme": "Agribusiness",
+    "month": "2026-11",
+    "on": false,
+    "heat": 0.62,
+    "mentions": 1,
+    "glut": 1.16
+   },
+   {
+    "theme": "Auto dealers / rental",
+    "month": "2026-11",
+    "on": false,
+    "heat": 0.61,
+    "mentions": 3,
+    "glut": 1.06
+   },
+   {
+    "theme": "Thermal coal miners",
+    "month": "2026-11",
+    "on": false,
+    "heat": 0.56,
+    "mentions": 7,
+    "glut": 0.6
+   },
+   {
+    "theme": "Fertiliser producers",
+    "month": "2026-11",
+    "on": false,
+    "heat": 0.49,
+    "mentions": 5,
+    "glut": 1.0
+   },
+   {
+    "theme": "Lithium producers",
+    "month": "2026-11",
+    "on": false,
+    "heat": 0.46,
+    "mentions": 1,
+    "glut": 0.86
+   },
+   {
+    "theme": "Egg producers",
+    "month": "2026-11",
+    "on": false,
+    "heat": 0.3,
+    "mentions": 3,
+    "glut": 0.67
+   }
+  ]
+ },
+ "calls": {
+  "last_call": "2026-05-11",
+  "dormant": true,
+  "on": [],
+  "ended": "2026-07-02",
+  "ended_themes": [
+   "Oil & gas E&P",
+   "Aluminium smelters",
+   "Semiconductors",
+   "Memory chips (DRAM/HBM)",
+   "Electric power / grid connection",
+   "Housing / lots"
+  ]
+ },
+ "feeds": [
+  {
+   "name": "Commodity prices (World Bank)",
+   "what": "23 series, oil to cotton",
+   "latest": "2026-11",
+   "next": "2027-01-08"
+  },
+  {
+   "name": "Palladium (futures)",
+   "what": "1 series",
+   "latest": "2026-11",
+   "next": "2027-01-04"
+  },
+  {
+   "name": "Uranium, lithium (IMF)",
+   "what": "2 series",
+   "latest": "2026-11",
+   "next": "2027-01-25"
+  },
+  {
+   "name": "Lumber, used cars, eggs, chips (BLS)",
+   "what": "4 series",
+   "latest": "2026-11",
+   "next": "2027-01-25"
+  },
+  {
+   "name": "News talk (Hacker News)",
+   "what": "20 themes",
+   "latest": "2026-11",
+   "next": "2027-01-05"
+  },
+  {
+   "name": "Earnings calls (S&P 500)",
+   "what": "38 inputs",
+   "latest": "2026-05-11",
+   "next": "when a new edition of the open dataset appears",
+   "dormant": true
+  },
+  {
+   "name": "Share and futures prices (Yahoo)",
+   "what": "145 tickers",
+   "latest": "2026-12-24",
+   "next": "2026-12-28"
+  }
+ ]
+}
